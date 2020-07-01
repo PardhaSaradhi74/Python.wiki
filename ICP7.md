@@ -76,36 +76,24 @@ a. Tokenization b. POS c. Stemming d. Lemmatization e. Trigram f. Named Entity R
 
 **Solution:**
 
+**Tokenization**: Tokenization is process of breaking complete text into words known as tokens and below is screenshot of working code.
+
+**POS**: This is the process of classifying text into parts-of-speech and labelling them, below is screenshot of working code.
+
+**Stemming**: Stemming reduces a word into their root form, below is screenshot of working code.
+
+**Lemmatization**: It is process of defining POS and applying normalization rules on each POS, below is screenshot of working code.
+
+**Trigram**: It states continuous sequence of words from given text, below is screenshot of working code.
+
+**Named Entity Recognition**: It states that classifying elements in text into pre-defined categories, below is screenshot of working code.
+
+
 ![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/5.PNG)
 
 ![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/6.PNG)
 
 ![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/7.PNG)
-
-**Tokenization**: Tokenization is process of breaking complete text into words known as tokens and below is screenshot of working code.
-
-
-
-
-
-**POS**: This is the process of classifying text into parts-of-speech and labelling them, below is screenshot of working code.
-
-
-
-**Stemming**: Stemming reduces a word into their root form, below is screenshot of working code.
-
-
-
-**Lemmatization**: It is process of defining POS and applying normalization rules on each POS, below is screenshot of working code.
-
-
-
-**Trigram**: It states continuous sequence of words from given text, below is screenshot of working code.
-
-
-
-**Named Entity Recognition**: It states that classifying elements in text into pre-defined categories, below is screenshot of working code.
-
 
 
 
