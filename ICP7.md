@@ -36,7 +36,7 @@ Extract the following web URL text using BeautifulSoup https://en.wikipedia.org/
 
 Extracted text content of google wikipedia web page using beautiful soup get_tetx() method and performed some operations like removing spaces, splitting words and at the end appending to a file. Below is screenshot of working code.
 
-
+![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/3.PNG)
 
 **Problem 3.**
 
@@ -75,9 +75,6 @@ a. Tokenization b. POS c. Stemming d. Lemmatization e. Trigram f. Named Entity R
 
 
 
-
-
-![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/3.PNG)
 
 
 
