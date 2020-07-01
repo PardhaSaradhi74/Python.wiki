@@ -23,9 +23,10 @@ Now using argument stop words as english in TF-IDF vectorizer and calculating ac
 All scores are printed like this below.
 
 
+![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/1.PNG)
 
 
-This yields same score as using Naive Bayes algorithm. Overall applying SVM yields better score than other techniques
+![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/2.PNG)
 
 **Problem 2.** 
 
