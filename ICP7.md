@@ -76,6 +76,12 @@ a. Tokenization b. POS c. Stemming d. Lemmatization e. Trigram f. Named Entity R
 
 **Solution:**
 
+![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/5.PNG)
+
+![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/6.PNG)
+
+![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/7.PNG)
+
 **Tokenization**: Tokenization is process of breaking complete text into words known as tokens and below is screenshot of working code.
 
 
@@ -114,8 +120,3 @@ a. Tokenization b. POS c. Stemming d. Lemmatization e. Trigram f. Named Entity R
 
 ![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/4.PNG)
 
-![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/5.PNG)
-
-![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/6.PNG)
-
-![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/7.PNG)
