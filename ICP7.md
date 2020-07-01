@@ -60,7 +60,7 @@ Extracted text content of google wikipedia web page using beautiful soup get_tet
 
 
 
-**Problem 3. **
+**Problem 3.**
 
 Save it in input.txt
 
@@ -68,7 +68,7 @@ Below is screenshot of output text extracted from link.
 
 
 
-**Pr0blem 4.**
+**Problem 4.**
 
 Apply the following on the “input.txt”and show output: 
 
