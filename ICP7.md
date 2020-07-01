@@ -6,10 +6,6 @@
 
 In this class we dealt with text processing using Natural Language Toolkit(NLTK) by applying different methods on text data like unigram, bigram, trigram, tokenization, pos tagging, lemmatization, normalization, entity extraction, language model.
 
-Downloading NLTK:
-
-
-
 **Problem1:**
 
 Change the classifier in the given code to a. SVM and see how accuracy changes
@@ -18,28 +14,14 @@ Change the classifier in the given code to a. SVM and see how accuracy changes
 
 Imported required libraries and read a dataset from sklearn datasets then prepared training and testing data and transformed the data using TF-IDF vectorizer.Below is the screenshot working code.
 
-
-
-![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/1.PNG)
-
-
-![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/2.PNG)
-
 b. change the tfidfvectorizer to use bigram and see how the accuracy changes
-
-Now applying bigrams to TF-IDF vectorizer and calculating accuracy score as above.Below is the screenshot of working code.
-
-
-
-Accuracy score is decreased compared to initial score where Naive Bayes method has been applied.
 
 c. Set argument stop_words='english' and see how accuracy changes
 
-Now using argument stop words as english in TF-IDF vectorizer and calculating accuracy score. Below is the screenshot of working code.
-
-
+Now using argument stop words as english in TF-IDF vectorizer and calculating accuracy score. 
 
 All scores are printed like this below.
+
 
 
 
