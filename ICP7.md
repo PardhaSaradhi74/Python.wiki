@@ -20,15 +20,10 @@ Imported required libraries and read a dataset from sklearn datasets then prepar
 
 
 
-Then applied Naive Bayes algorithm on the training data and predicted using testing data and at the end calculated accuracy score. Below is the screenshot of working code.
+![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/1.PNG)
 
 
-
-Now applied Support Vector Machine(SVM) algorithm on the same data and calculated accuracy score.Below is the screenshot of working code.
-
-
-
-By comparing both scores we can see that SVM model yields higher accuracy than Naive Bayes
+![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/2.PNG)
 
 b. change the tfidfvectorizer to use bigram and see how the accuracy changes
 
@@ -98,11 +93,6 @@ a. Tokenization b. POS c. Stemming d. Lemmatization e. Trigram f. Named Entity R
 
 
 
-
-![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/1.PNG)
-
-
-![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/2.PNG)
 
 ![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/3.PNG)
 
