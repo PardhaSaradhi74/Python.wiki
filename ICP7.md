@@ -66,7 +66,7 @@ Save it in input.txt
 
 Below is screenshot of output text extracted from link.
 
-
+![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/4.PNG)
 
 **Problem 4.**
 
@@ -106,5 +106,5 @@ a. Tokenization b. POS c. Stemming d. Lemmatization e. Trigram f. Named Entity R
 
 ![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/3.PNG)
 
-![](https://raw.githubusercontent.com/PardhaSaradhi74/Python/master/ICP7/4.PNG)
+
 
